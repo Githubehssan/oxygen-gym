@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>باشگاه ورزشی اکسیژن | خانه قدرت و سلامتی</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Vazirmatn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f97316', /* Orange-500 */
+                        secondary: '#18181b', /* Zinc-900 */
+                        darkbg: '#09090b', /* Zinc-950 */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkbg text-zinc-100 overflow-x-hidden">
+
+    <!-- 1. هدر و منو (Navbar) -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-darkbg/90 backdrop-blur-md border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- لوگو -->
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <span class="text-primary text-3xl font-extrabold tracking-wider"><i class="fa-solid fa-dumbbell"></i> اکسیژن</span>
+                </div>
+                
+                <!-- منوی دسکتاپ -->
+                <nav class="hidden md:flex space-x-8 space-x-reverse">
+                    <a href="#home" class="text-zinc-300 hover:text-primary transition duration-300 font-medium">خانه</a>
+                    <a href="#classes" class="text-zinc-300 hover:text-primary transition duration-300 font-medium">رشته‌های ورزشی</a>
+                    <a href="#trainers" class="text-zinc-300 hover:text-primary transition duration-300 font-medium">مربیان</a>
+                    <a href="#schedule" class="text-zinc-300 hover:text-primary transition duration-300 font-medium">برنامه هفتگی</a>
+                    <a href="#pricing" class="text-zinc-300 hover:text-primary transition duration-300 font-medium">تعرفه‌ها</a>
+                    <a href="#contact" class="text-zinc-300 hover:text-primary transition duration-300 font-medium">تماس با ما</a>
+                </nav>
+
+                <!-- دکمه اکشن -->
+                <div class="hidden md:block">
+                    <a href="#pricing" class="bg-primary hover:bg-orange-600 text-white px-6 py-2.5 rounded-full font-bold transition duration-300 shadow-lg shadow-primary/20">ثبت‌نام آنلاین</a>
+                </div>
+
+                <!-- دکمه منوی موبایل -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-zinc-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- منوی کشویی موبایل -->
+        <div id="mobile-menu" class="hidden md:hidden bg-secondary border-b border-zinc-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block text-zinc-300 hover:text-primary py-2 font-medium">خانه</a>
+            <a href="#classes" class="block text-zinc-300 hover:text-primary py-2 font-medium">رشته‌های ورزشی</a>
+            <a href="#trainers" class="block text-zinc-300 hover:text-primary py-2 font-medium">مربیان</a>
+            <a href="#schedule" class="block text-zinc-300 hover:text-primary py-2 font-medium">برنامه هفتگی</a>
+            <a href="#pricing" class="block text-zinc-300 hover:text-primary py-2 font-medium">تعرفه‌ها</a>
+            <a href="#contact" class="block text-zinc-300 hover:text-primary py-2 font-medium">تماس با ما</a>
+            <a href="#pricing" class="block bg-primary text-white text-center py-2.5 rounded-lg font-bold">ثبت‌نام آنلاین</a>
+        </div>
+    </header>
+
+    <!-- 2. بنر اصلی (Hero Section) -->
+    <section id="home" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(9,9,11,0.7), rgba(9,9,11,0.95)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80');">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10 mt-16">
+            <span class="text-primary font-bold tracking-widest uppercase text-sm sm:text-base bg-primary/10 px-4 py-1.5 rounded-full border border-primary/20">مسیر تغییر از اینجا شروع میشه</span>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-white mt-6 leading-tight">
+                قدرت خودت رو <br class="hidden sm:inline"> <span class="text-primary">آزاد کن</span>
+            </h1>
+            <p class="text-zinc-400 text-base sm:text-xl max-w-2xl mx-auto mt-6 leading-relaxed">
+                در باشگاه ورزشی اکسیژن با پیشرفته‌ترین تجهیزات، مربیان بین‌المللی و برنامه‌های تخصصی، سریع‌تر و اصولی‌تر به اندام ایده‌آل خود برسید.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#pricing" class="bg-primary hover:bg-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition duration-300 shadow-lg shadow-primary/30">شروع تمرین</a>
+                <a href="#classes" class="bg-transparent hover:bg-zinc-800 text-white border-2 border-zinc-700 hover:border-zinc-500 px-8 py-4 rounded-full font-bold text-lg transition duration-300">مشاهده کلاس‌ها</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. بخش آمار (Stats) -->
+    <section class="py-12 bg-secondary border-y border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl sm:text-5xl font-black text-primary">۱۵+</div>
+                    <div class="text-zinc-400 text-sm sm:text-base mt-2">مربی متخصص</div>
+                </div>
+                <div>
+                    <div class="text-4xl sm:text-5xl font-black text-primary">۱۰۰۰+</div>
+                    <div class="text-zinc-400 text-sm sm:text-base mt-2">عضو فعال</div>
+                </div>
+                <div>
+                    <div class="text-4xl sm:text-5xl font-black text-primary">۵۰+</div>
+                    <div class="text-zinc-400 text-sm sm:text-base mt-2">دستگاه مدرن</div>
+                </div>
+                <div>
+                    <div class="text-4xl sm:text-5xl font-black text-primary">۲۴/۷</div>
+                    <div class="text-zinc-400 text-sm sm:text-base mt-2">پشتیبانی و مشاوره</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. رشته‌های ورزشی (Classes) -->
+    <section id="classes" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-primary font-bold text-sm tracking-wider uppercase">رشته‌های ورزشی</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">کلاس‌های متنوع متناسب با هدف شما</h2>
+            <p class="text-zinc-400 mt-4">ما برای هر سطح از آمادگی جسمانی و هر هدفی، کلاس ویژه‌ای طراحی کرده‌ایم.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- کارت بدنسازی -->
+            <div class="bg-secondary rounded-2xl overflow-hidden border border-zinc-800 hover:border-primary/50 transition duration-300 group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80" alt="بدنسازی" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white group-hover:text-primary transition duration-300">بدنسازی و پرورش اندام</h3>
+                    <p class="text-zinc-400 mt-3 text-sm leading-relaxed">افزایش حجم عضلانی، قدرت بدنی و کات کردن با برنامه‌های تمرینی اختصاصی و دستگاه‌های پیشرفته.</p>
+                    <div class="mt-6 flex justify-between items-center border-t border-zinc-800 pt-4">
+                        <span class="text-zinc-500 text-xs"><i class="fa-regular fa-clock ml-1"></i> شنبه تا پنجشنبه</span>
+                        <a href="#contact" class="text-primary hover:text-orange-400 text-sm font-bold">اطلاعات بیشتر <i class="fa-solid fa-arrow-left mr-1 text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- کارت کراس‌فیت -->
+            <div class="bg-secondary rounded-2xl overflow-hidden border border-zinc-800 hover:border-primary/50 transition duration-300 group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80" alt="کراس فیت" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white group-hover:text-primary transition duration-300">کراس‌فیت (CrossFit)</h3>
+                    <p class="text-zinc-400 mt-3 text-sm leading-relaxed">تمرینات پرشدت و عملکردی برای افزایش همزمان استقامت، سرعت، انعطاف‌پذیری و قدرت انفجاری.</p>
+                    <div class="mt-6 flex justify-between items-center border-t border-zinc-800 pt-4">
+                        <span class="text-zinc-500 text-xs"><i class="fa-regular fa-clock ml-1"></i> روزهای زوج</span>
+                        <a href="#contact" class="text-primary hover:text-orange-400 text-sm font-bold">اطلاعات بیشتر <i class="fa-solid fa-arrow-left mr-1 text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- کارت تی آر ایکس -->
+            <div class="bg-secondary rounded-2xl overflow-hidden border border-zinc-800 hover:border-primary/50 transition duration-300 group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=600&q=80" alt="TRX" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-white group-hover:text-primary transition duration-300">تمرینات معلق (TRX)</h3>
+                    <p class="text-zinc-400 mt-3 text-sm leading-relaxed">تقویت عضلات کور (Core)، بهبود تعادل و چربی‌سوزی بالا با استفاده از وزن بدن و بندهای مخصوص TRX.</p>
+                    <div class="mt-6 flex justify-between items-center border-t border-zinc-800 pt-4">
+                        <span class="text-zinc-500 text-xs"><i class="fa-regular fa-clock ml-1"></i> روزهای فرد</span>
+                        <a href="#contact" class="text-primary hover:text-orange-400 text-sm font-bold">اطلاعات بیشتر <i class="fa-solid fa-arrow-left mr-1 text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. مربیان (Trainers) -->
+    <section id="trainers" class="py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-bold text-sm tracking-wider uppercase">تیم حرفه‌ای ما</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">با مربیان باسابقه و تراز اول تمرین کنید</h2>
+                <p class="text-zinc-400 mt-4">مربیان ما دارای مدارک بین‌المللی و سال‌ها تجربه در هدایت ورزشکاران هستند.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- مربی ۱ -->
+                <div class="bg-darkbg rounded-2xl overflow-hidden border border-zinc-800 group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=500&q=80" alt="مربی" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-white">استاد رضا کریمی</h3>
+                        <p class="text-primary text-sm mt-1">مربی ارشد بدنسازی و فیتنس</p>
+                        <p class="text-zinc-500 text-xs mt-3">۱۰ سال سابقه | قهرمان مسابقات کشوری فیزیک</p>
+                        <div class="flex justify-center gap-4 mt-4 text-zinc-400">
+                            <a href="#" class="hover:text-primary"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="hover:text-primary"><i class="fa-brands fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مربی ۲ -->
+                <div class="bg-darkbg rounded-2xl overflow-hidden border border-zinc-800 group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=500&q=80" alt="مربی" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-white">سارا احمدی</h3>
+                        <p class="text-primary text-sm mt-1">مربی تخصصی کراس‌فیت و TRX</p>
+                        <p class="text-zinc-500 text-xs mt-3">کارشناس تربیت بدنی | مدرک بین‌المللی TRX</p>
+                        <div class="flex justify-center gap-4 mt-4 text-zinc-400">
+                            <a href="#" class="hover:text-primary"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="hover:text-primary"><i class="fa-brands fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مربی ۳ -->
+                <div class="bg-darkbg rounded-2xl overflow-hidden border border-zinc-800 group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a25f1?auto=format&fit=crop&w=500&q=80" alt="مربی" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-white">امیرحسین راد</h3>
+                        <p class="text-primary text-sm mt-1">مشاور تغذیه و مربی تمرینات قدرتی</p>
+                        <p class="text-zinc-500 text-xs mt-3">متخصص تغذیه ورزشی | طراح برنامه‌های کاهش وزن</p>
+                        <div class="flex justify-center gap-4 mt-4 text-zinc-400">
+                            <a href="#" class="hover:text-primary"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="hover:text-primary"><i class="fa-brands fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. برنامه هفتگی (Schedule) -->
+    <section id="schedule" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-primary font-bold text-sm tracking-wider uppercase">برنامه زمانی</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">جدول زمان‌بندی کلاس‌ها</h2>
+            <p class="text-zinc-400 mt-4">ساعت حضور خود را با برنامه‌های متنوع ما هماهنگ کنید.</p>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-zinc-800">
+            <table class="w-full text-right border-collapse bg-secondary">
+                <thead>
+                    <tr class="border-b border-zinc-800 bg-zinc-900/50 text-primary font-bold">
+                        <th class="p-4 sm:p-6">سانس / روز</th>
+                        <th class="p-4 sm:p-6">شنبه</th>
+                        <th class="p-4 sm:p-6">یکشنبه</th>
+                        <th class="p-4 sm:p-6">دوشنبه</th>
+                        <th class="p-4 sm:p-6">سه‌شنبه</th>
+                        <th class="p-4 sm:p-6">چهارشنبه</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-zinc-800 text-zinc-300">
+                    <tr>
+                        <td class="p-4 sm:p-6 font-bold text-white">۰۸:۰۰ - ۱۰:۰۰</td>
+                        <td class="p-4 sm:p-6">بدنسازی (عمومی)</td>
+                        <td class="p-4 sm:p-6">یوگا (بانوان)</td>
+                        <td class="p-4 sm:p-6">بدنسازی (عمومی)</td>
+                        <td class="p-4 sm:p-6">یوگا (بانوان)</td>
+                        <td class="p-4 sm:p-6">بدنسازی (عمومی)</td>
+                    </tr>
+                    <tr class="bg-zinc-900/20">
+                        <td class="p-4 sm:p-6 font-bold text-white">۱۰:۰۰ - ۱۲:۰۰</td>
+                        <td class="p-4 sm:p-6">پیلاتس</td>
+                        <td class="p-4 sm:p-6">TRX (بانوان)</td>
+                        <td class="p-4 sm:p-6">پیلاتس</td>
+                        <td class="p-4 sm:p-6">TRX (بانوان)</td>
+                        <td class="p-4 sm:p-6">پیلاتس</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 sm:p-6 font-bold text-white">۱۶:۰۰ - ۱۸:۰۰</td>
+                        <td class="p-4 sm:p-6">کراس‌فیت (آقایان)</td>
+                        <td class="p-4 sm:p-6">بدنسازی تخصصی</td>
+                        <td class="p-4 sm:p-6">کراس‌فیت (آقایان)</td>
+                        <td class="p-4 sm:p-6">بدنسازی تخصصی</td>
+                        <td class="p-4 sm:p-6">کراس‌فیت (آقایان)</td>
+                    </tr>
+                    <tr class="bg-zinc-900/20">
+                        <td class="p-4 sm:p-6 font-bold text-white">۱۸:۰۰ - ۲۰:۰۰</td>
+                        <td class="p-4 sm:p-6">TRX (آقایان)</td>
+                        <td class="p-4 sm:p-6">فیتنس گروهی</td>
+                        <td class="p-4 sm:p-6">TRX (آقایان)</td>
+                        <td class="p-4 sm:p-6">فیتنس گروهی</td>
+                        <td class="p-4 sm:p-6">TRX (آقایان)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 7. تعرفه‌ها و قیمت‌گذاری (Pricing) -->
+    <section id="pricing" class="py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-bold text-sm tracking-wider uppercase">پلن‌های عضویت</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">پلن مناسب خودت رو انتخاب کن</h2>
+                <p class="text-zinc-400 mt-4">بدون هزینه اضافی، شفاف و متناسب با نیاز شما</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- پلن برنزی -->
+                <div class="bg-darkbg rounded-2xl p-8 border border-zinc-800 flex flex-col justify-between hover:border-zinc-700 transition duration-300">
+                    <div>
+                        <h3 class="text-xl font-bold text-white">عضویت یک‌ماهه</h3>
+                        <p class="text-zinc-500 text-sm mt-2">مناسب برای شروع و تست محیط</p>
+                        <div class="mt-6 flex items-baseline gap-1">
+                            <span class="text-4xl font-black text-white">۷۵۰,۰۰۰</span>
+                            <span class="text-zinc-400 text-sm">تومان / ماه</span>
+                        </div>
+                        <ul class="mt-8 space-y-4 text-zinc-300 text-sm">
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> دسترسی به سالن بدنسازی</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> استفاده از رختکن و دوش</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> ۱ جلسه مشاوره با مربی</li>
+                            <li class="text-zinc-600 line-through"><i class="fa-solid fa-xmark ml-2"></i> برنامه تمرینی اختصاصی</li>
+                            <li class="text-zinc-600 line-through"><i class="fa-solid fa-xmark ml-2"></i> برنامه تغذیه تخصصی</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-zinc-800 hover:bg-zinc-700 text-white py-3 rounded-xl font-bold transition duration-300">انتخاب پلن</button>
+                </div>
+
+                <!-- پلن طلایی (ویژه) -->
+                <div class="bg-darkbg rounded-2xl p-8 border-2 border-primary flex flex-col justify-between relative transform md:-translate-y-4 shadow-2xl shadow-primary/10">
+                    <span class="absolute -top-4 right-1/2 translate-x-1/2 bg-primary text-white text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider">پیشنهاد ویژه</span>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">عضویت سه‌ماهه</h3>
+                        <p class="text-zinc-500 text-sm mt-2">بیشترین محبوبیت بین ورزشکاران</p>
+                        <div class="mt-6 flex items-baseline gap-1">
+                            <span class="text-4xl font-black text-white">۱,۹۵۰,۰۰۰</span>
+                            <span class="text-zinc-400 text-sm">تومان / دوره</span>
+                        </div>
+                        <ul class="mt-8 space-y-4 text-zinc-300 text-sm">
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> دسترسی نامحدود به تمام سالن‌ها</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> برنامه تمرینی اختصاصی (رایگان)</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> ۳ جلسه مشاوره با مربی</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> دسترسی به بوفه و پارکینگ اختصاصی</li>
+                            <li class="text-zinc-600 line-through"><i class="fa-solid fa-xmark ml-2"></i> برنامه تغذیه تخصصی</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-primary hover:bg-orange-600 text-white py-3 rounded-xl font-bold transition duration-300 shadow-lg shadow-primary/20">انتخاب پلن ویژه</button>
+                </div>
+
+                <!-- پلن VIP -->
+                <div class="bg-darkbg rounded-2xl p-8 border border-zinc-800 flex flex-col justify-between hover:border-zinc-700 transition duration-300">
+                    <div>
+                        <h3 class="text-xl font-bold text-white">عضویت شش‌ماهه (VIP)</h3>
+                        <p class="text-zinc-500 text-sm mt-2">برای ورزشکاران مصمم و حرفه‌ای</p>
+                        <div class="mt-6 flex items-baseline gap-1">
+                            <span class="text-4xl font-black text-white">۳,۶۰۰,۰۰۰</span>
+                            <span class="text-zinc-400 text-sm">تومان / دوره</span>
+                        </div>
+                        <ul class="mt-8 space-y-4 text-zinc-300 text-sm">
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> دسترسی نامحدود ۲۴ ساعته</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> برنامه تمرینی و تغذیه اختصاصی ماهانه</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> جلسات خصوصی با مربی (۵ جلسه)</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> کمد اختصاصی دائمی</li>
+                            <li><i class="fa-solid fa-check text-primary ml-2"></i> تخفیف ۱۰ درصدی خرید مکمل از بوفه</li>
+                        </ul>
+                    </div>
+                    <button class="mt-8 w-full bg-zinc-800 hover:bg-zinc-700 text-white py-3 rounded-xl font-bold transition duration-300">انتخاب پلن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. نظرات مشتریان (Testimonials) -->
+    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-primary font-bold text-sm tracking-wider uppercase">نظرات ورزشکاران</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">اعضای باشگاه در مورد ما چه می‌گویند؟</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- نظر ۱ -->
+            <div class="bg-secondary p-8 rounded-2xl border border-zinc-800 relative">
+                <span class="text-6xl text-primary/10 absolute top-4 left-6 font-serif">“</span>
+                <div class="flex items-center gap-4 mb-6">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="کاربر" class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                        <h4 class="font-bold text-white">مهسا رضایی</h4>
+                        <span class="text-zinc-500 text-xs">عضو بخش یوگا و فیتنس</span>
+                    </div>
+                </div>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    محیط باشگاه فوق‌العاده تمیز و بهداشتیه. مربی‌های بخش بانوان خیلی باحوصله و حرفه‌ای راهنمایی می‌کنن. من توی ۳ ماه تغییرات خیلی خوبی داشتم.
+                </p>
+            </div>
+
+            <!-- نظر ۲ -->
+            <div class="bg-secondary p-8 rounded-2xl border border-zinc-800 relative">
+                <span class="text-6xl text-primary/10 absolute top-4 left-6 font-serif">“</span>
+                <div class="flex items-center gap-4 mb-6">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="کاربر" class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                        <h4 class="font-bold text-white">علی حسینی</h4>
+                        <span class="text-zinc-500 text-xs">عضو بخش کراس‌فیت</span>
+                    </div>
+                </div>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    تجهیزات کراس‌فیت این باشگاه بی‌نظیره. جو خیلی پرانرژی و انگیزه‌بخشی داره و مربی‌ها واقعاً روی فرم صحیح حرکات نظارت دقیق دارن.
+                </p>
+            </div>
+
+            <!-- font-serif نظر ۳ -->
+            <div class="bg-secondary p-8 rounded-2xl border border-zinc-800 relative">
+                <span class="text-6xl text-primary/10 absolute top-4 left-6 font-serif">“</span>
+                <div class="flex items-center gap-4 mb-6">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="کاربر" class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                        <h4 class="font-bold text-white">محمد احمدی</h4>
+                        <span class="text-zinc-500 text-xs">عضو بخش بدنسازی</span>
+                    </div>
+                </div>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    بهترین ویژگی اکسیژن، خلوت بودن و مدیریت عالی سانس‌هاست. هیچ‌وقت معطل خالی شدن دستگاه‌ها نمی‌شید. برخورد پرسنل هم عالیه.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. تماس با ما (Contact Us) -->
+    <section id="contact" class="py-24 bg-secondary border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- اطلاعات تماس -->
+                <div>
+                    <span class="text-primary font-bold text-sm tracking-wider uppercase">ارتباط با ما</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">منتظر حضور شما هستیم</h2>
+                    <p class="text-zinc-400 mt-4 leading-relaxed">
+                        برای بازدید حضوری از باشگاه، دریافت مشاوره رایگان با مربیان یا هرگونه سوال، می‌توانید با ما در تماس باشید یا فرم روبرو را پر کنید.
